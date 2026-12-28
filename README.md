@@ -60,31 +60,6 @@ Hello! I'm **Shubham Prakash Rokade**, an Electronics and Telecommunication Engi
 | Smart Retail Assistant | React Native, Firebase | Smart retail application with AI-based features. |
 | EduBot | Python, LangChain, Streamlit | AI-powered educational assistant. |
 
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shubhamrokade8767&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamrokade8767&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=shubhamrokade8767&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/shubhamrokade8767/shubhamrokade8767/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
-
-</div>
 
 ---
 
