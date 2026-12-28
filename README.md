@@ -1,87 +1,119 @@
-# Hi, I'm Shubham Prakash Rokade 👋
+<!-- ===================== HEADER ===================== -->
 
-### Java Developer | Spring Boot | Backend Development | Full Stack Enthusiast
+<div align="center">
 
-I am a passionate software developer interested in building scalable applications, developing REST APIs, and solving real-world problems through technology.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Shubham%20Prakash%20Rokade&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Java%20%7C%20Spring%20Boot&descAlignY=60&descSize=16" width="100%" />
 
-- 🔭 Currently working on Java and Spring Boot projects.
-- 🌱 Learning advanced Java, Spring Boot, and full-stack development.
-- 💻 Interested in Backend Development and Software Engineering.
-- 🤝 Open to collaboration and exciting development opportunities.
-- 📫 Explore my projects and connect with me!
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Developer+%F0%9F%92%BB;Spring+Boot+Backend+Developer;REST+API+Enthusiast;Always+Learning+New+Technologies" alt="Typing SVG" />
+</a>
 
----
+<p>
+<a href="https://github.com/shubhamrokade8767">
+<img src="https://komarev.com/ghpvc/?username=shubhamrokade8767&label=PROFILE+VIEWS&color=0e75b6&style=flat" />
+</a>
+</p>
 
-### 🛠️ Tech Stack
-
-**Programming Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Backend Development**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-
-**Frontend Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-**Database & Tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+</div>
 
 ---
 
-### 🚀 Featured Projects
+## 👨‍💻 About Me
 
-**1. Classic Models Backend**
-- Backend application using Java and Spring Boot.
-- REST API development and database integration.
-- MySQL, Spring Data JPA, Hibernate.
+Hello! I'm **Shubham Prakash Rokade**, an Electronics and Telecommunication Engineering graduate passionate about software development and building practical applications.
 
-**2. Banking Management System**
-- Banking application with account management.
-- Java, Spring Boot, MySQL, Thymeleaf.
-
-**3. Smart Retail Assistant**
-- Mobile application with Firebase integration.
-- Virtual try-on and AI-based recommendations.
-
-**4. EduBot**
-- AI-powered educational chatbot.
-- LangChain, RAG, Python, Streamlit.
+- 🔭 Working on Java and Spring Boot applications.
+- 🌱 Exploring backend development and full-stack technologies.
+- 💡 Interested in software engineering, APIs and database design.
+- 🎯 Focused on improving problem-solving and coding skills.
+- 🤝 Open to collaboration and learning opportunities.
 
 ---
 
-### 📊 GitHub Statistics
+## ⚡ Technical Arsenal
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubhamrokade8767&show_icons=true&theme=tokyonight&hide_border=true)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamrokade8767&layout=compact&theme=tokyonight&hide_border=true)
+### Programming Languages
+<img src="https://skillicons.dev/icons?i=java,python,javascript" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=shubhamrokade8767&theme=tokyonight&hide_border=true)
+### Backend Development
+<img src="https://skillicons.dev/icons?i=spring,hibernate,maven" />
+
+### Frontend Development
+<img src="https://skillicons.dev/icons?i=html,css,react" />
+
+### Database & Tools
+<img src="https://skillicons.dev/icons?i=mysql,firebase,git,github,postman,idea,vscode" />
+
+</div>
 
 ---
 
-### 🌐 Connect With Me
+## 🚀 Featured Projects
 
-- GitHub: [@shubhamrokade8767](https://github.com/shubhamrokade8767)
-- Portfolio: [Visit My Portfolio](https://portfolio-website.shubhamrokade8767.workers.dev/)
+| Project | Technologies | Description |
+|---|---|---|
+| [Classic Models Backend](https://github.com/shubhamrokade8767/classic-models-backend) | Java, Spring Boot, MySQL | Backend APIs for Classic Models business management. |
+| [Bus Reservation System](https://github.com/shubhamrokade8767/bus-reservation-system) | Java, Spring Boot, MySQL | Bus reservation and management application. |
+| Banking Management System | Java, Spring Boot, MySQL, Thymeleaf | Banking application with account management. |
+| Smart Retail Assistant | React Native, Firebase | Smart retail application with AI-based features. |
+| EduBot | Python, LangChain, Streamlit | AI-powered educational assistant. |
 
 ---
 
-### 💡 Developer Quote
+## 📊 GitHub Analytics
 
-"First, solve the problem. Then, write the code."
+<div align="center">
 
-⭐ Thanks for visiting my GitHub profile!
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shubhamrokade8767&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamrokade8767&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=shubhamrokade8767&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/shubhamrokade8767/shubhamrokade8767/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/shubhamrokade8767">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://portfolio-website.shubhamrokade8767.workers.dev/">
+<img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<!-- Add your LinkedIn profile URL here -->
+
+</div>
+
+---
+
+<div align="center">
+
+### 💭 Developer Mindset
+
+*"Great things are built one commit at a time."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+
+**Thanks for visiting my profile! ⭐**
+
+</div>
